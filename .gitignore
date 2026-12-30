@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/*
+data/processed/*.sqlite
+data/processed/sales_full.csv
+*.log
+.DS_Store
+.ipynb_checkpoints/
+*.inspect.ndjson
+data/processed/excel_input.json

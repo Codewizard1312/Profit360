@@ -1,0 +1,172 @@
+[
+  {
+    "number": 1,
+    "name": "Executive Command Centre",
+    "subtitle": "FY2026 financial performance and margin erosion",
+    "charts": [
+      "Revenue over six years",
+      "Operating profit over six years",
+      "FY2026 margin by region"
+    ]
+  },
+  {
+    "number": 2,
+    "name": "Revenue Intelligence",
+    "subtitle": "Sales growth, seasonality and price / volume drivers",
+    "charts": [
+      "Monthly revenue",
+      "Average selling price",
+      "Monthly units"
+    ]
+  },
+  {
+    "number": 3,
+    "name": "Profitability Intelligence",
+    "subtitle": "Gross profit, operating earnings and channel contribution",
+    "charts": [
+      "Operating profit trend",
+      "Profit by category",
+      "Profit by channel"
+    ]
+  },
+  {
+    "number": 4,
+    "name": "Margin Leakage Analysis",
+    "subtitle": "Reconciled FY2025 to FY2026 operating-profit bridge",
+    "charts": [
+      "Drivers of annual profit change",
+      "Operating margin by year",
+      "FY26 cost composition"
+    ]
+  },
+  {
+    "number": 5,
+    "name": "Product Profitability",
+    "subtitle": "Portfolio contribution, ABC classification and loss review",
+    "charts": [
+      "FY26 product category profit",
+      "Lifetime ABC revenue",
+      "Lowest lifetime SKU profit"
+    ]
+  },
+  {
+    "number": 6,
+    "name": "Customer Profitability",
+    "subtitle": "Historical cohort value, concentration and RFM segmentation",
+    "charts": [
+      "FY26 customer segment profit",
+      "Lifetime customer cohort revenue",
+      "RFM cluster counts"
+    ]
+  },
+  {
+    "number": 7,
+    "name": "Geographic Intelligence",
+    "subtitle": "Country performance using normalized USD amounts",
+    "charts": [
+      "Revenue by country",
+      "Regional operating margin",
+      "Lowest country profitability"
+    ]
+  },
+  {
+    "number": 8,
+    "name": "Cost Intelligence",
+    "subtitle": "Expense composition, department spend and cost-to-sales ratio",
+    "charts": [
+      "FY26 operating costs",
+      "Department overhead",
+      "Monthly cost-to-sales"
+    ]
+  },
+  {
+    "number": 9,
+    "name": "Pricing Intelligence",
+    "subtitle": "Realized unit prices and contribution economics",
+    "charts": [
+      "Realized price over time",
+      "Realized unit price by category",
+      "Category margin"
+    ]
+  },
+  {
+    "number": 10,
+    "name": "Discount Optimization",
+    "subtitle": "Discount bands, realized margin and loss exposure",
+    "charts": [
+      "Operating margin by discount band",
+      "Loss-making orders by discount band",
+      "Weighted discount trend"
+    ]
+  },
+  {
+    "number": 11,
+    "name": "Sales Channel Performance",
+    "subtitle": "Net revenue, contribution and return exposure",
+    "charts": [
+      "Channel net revenue",
+      "Channel operating margin",
+      "Return leakage by channel"
+    ]
+  },
+  {
+    "number": 12,
+    "name": "Supply Chain Economics",
+    "subtitle": "Procurement variances and supplier service performance",
+    "charts": [
+      "Largest supplier cost variances",
+      "Supplier delivery days (slowest)",
+      "On-time rate (lowest)"
+    ]
+  },
+  {
+    "number": 13,
+    "name": "Budget vs Actual",
+    "subtitle": "Monthly deviations from planning targets",
+    "charts": [
+      "Monthly profit variance",
+      "FY26 actual revenue",
+      "FY26 planned revenue"
+    ]
+  },
+  {
+    "number": 14,
+    "name": "Working Capital Intelligence",
+    "subtitle": "Cash conversion cycle using monthly balance and monthly flows",
+    "charts": [
+      "Cash conversion cycle",
+      "Days sales outstanding",
+      "Days inventory outstanding"
+    ]
+  },
+  {
+    "number": 15,
+    "name": "Financial Forecasting",
+    "subtitle": "2027 projections from time-ordered model selection",
+    "charts": [
+      "Operating profit: history + forecast",
+      "Revenue: history + forecast",
+      "Forecast lower profit estimate"
+    ]
+  },
+  {
+    "number": 16,
+    "name": "What-If Scenario Simulator",
+    "subtitle": "Editable Excel case drivers and Tableau parameter design",
+    "charts": [
+      "Operating profit by scenario",
+      "Projected net revenue",
+      "Break-even sales"
+    ]
+  },
+  {
+    "number": 17,
+    "name": "Strategic Decision Centre",
+    "subtitle": "Evidence-linked priorities and modeled profit recovery",
+    "charts": [
+      "Cost/discount impacts and recovery",
+      "Scenario incremental profit",
+      "FY26 regional profit"
+    ]
+  }
+]

@@ -1,0 +1,3359 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook original-version="18.1" version="18.1" source-build="2024.2.0" source-platform="win" xml:base="">
+  <preferences />
+  <datasources>
+    <datasource caption="Revenue over six years" inline="true" name="textscan.p01_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p01_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p01_v1.csv" table="[p01_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Operating profit over six years" inline="true" name="textscan.p01_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p01_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p01_v2.csv" table="[p01_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY2026 margin by region" inline="true" name="textscan.p01_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p01_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p01_v3.csv" table="[p01_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Monthly revenue" inline="true" name="textscan.p02_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p02_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p02_v1.csv" table="[p02_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Average selling price" inline="true" name="textscan.p02_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p02_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p02_v2.csv" table="[p02_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Monthly units" inline="true" name="textscan.p02_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p02_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p02_v3.csv" table="[p02_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Operating profit trend" inline="true" name="textscan.p03_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p03_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p03_v1.csv" table="[p03_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Profit by category" inline="true" name="textscan.p03_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p03_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p03_v2.csv" table="[p03_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Profit by channel" inline="true" name="textscan.p03_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p03_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p03_v3.csv" table="[p03_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Drivers of annual profit change" inline="true" name="textscan.p04_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p04_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p04_v1.csv" table="[p04_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Operating margin by year" inline="true" name="textscan.p04_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p04_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p04_v2.csv" table="[p04_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY26 cost composition" inline="true" name="textscan.p04_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p04_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p04_v3.csv" table="[p04_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY26 product category profit" inline="true" name="textscan.p05_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p05_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p05_v1.csv" table="[p05_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Lifetime ABC revenue" inline="true" name="textscan.p05_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p05_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p05_v2.csv" table="[p05_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Lowest lifetime SKU profit" inline="true" name="textscan.p05_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p05_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p05_v3.csv" table="[p05_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY26 customer segment profit" inline="true" name="textscan.p06_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p06_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p06_v1.csv" table="[p06_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Lifetime customer cohort revenue" inline="true" name="textscan.p06_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p06_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p06_v2.csv" table="[p06_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="RFM cluster counts" inline="true" name="textscan.p06_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p06_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p06_v3.csv" table="[p06_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Revenue by country" inline="true" name="textscan.p07_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p07_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p07_v1.csv" table="[p07_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Regional operating margin" inline="true" name="textscan.p07_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p07_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p07_v2.csv" table="[p07_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Lowest country profitability" inline="true" name="textscan.p07_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p07_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p07_v3.csv" table="[p07_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY26 operating costs" inline="true" name="textscan.p08_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p08_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p08_v1.csv" table="[p08_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Department overhead" inline="true" name="textscan.p08_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p08_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p08_v2.csv" table="[p08_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Monthly cost-to-sales" inline="true" name="textscan.p08_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p08_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p08_v3.csv" table="[p08_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Realized price over time" inline="true" name="textscan.p09_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p09_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p09_v1.csv" table="[p09_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Realized unit price by category" inline="true" name="textscan.p09_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p09_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p09_v2.csv" table="[p09_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Category margin" inline="true" name="textscan.p09_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p09_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p09_v3.csv" table="[p09_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Operating margin by discount band" inline="true" name="textscan.p10_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p10_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p10_v1.csv" table="[p10_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Loss-making orders by discount band" inline="true" name="textscan.p10_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p10_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p10_v2.csv" table="[p10_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Weighted discount trend" inline="true" name="textscan.p10_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p10_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p10_v3.csv" table="[p10_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Channel net revenue" inline="true" name="textscan.p11_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p11_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p11_v1.csv" table="[p11_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Channel operating margin" inline="true" name="textscan.p11_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p11_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p11_v2.csv" table="[p11_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Return leakage by channel" inline="true" name="textscan.p11_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p11_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p11_v3.csv" table="[p11_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Largest supplier cost variances" inline="true" name="textscan.p12_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p12_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p12_v1.csv" table="[p12_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Supplier delivery days (slowest)" inline="true" name="textscan.p12_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p12_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p12_v2.csv" table="[p12_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="On-time rate (lowest)" inline="true" name="textscan.p12_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p12_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p12_v3.csv" table="[p12_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Monthly profit variance" inline="true" name="textscan.p13_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p13_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p13_v1.csv" table="[p13_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY26 actual revenue" inline="true" name="textscan.p13_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p13_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p13_v2.csv" table="[p13_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY26 planned revenue" inline="true" name="textscan.p13_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p13_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p13_v3.csv" table="[p13_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Cash conversion cycle" inline="true" name="textscan.p14_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p14_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p14_v1.csv" table="[p14_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Days sales outstanding" inline="true" name="textscan.p14_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p14_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p14_v2.csv" table="[p14_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Days inventory outstanding" inline="true" name="textscan.p14_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p14_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p14_v3.csv" table="[p14_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Operating profit: history + forecast" inline="true" name="textscan.p15_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p15_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p15_v1.csv" table="[p15_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Revenue: history + forecast" inline="true" name="textscan.p15_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p15_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p15_v2.csv" table="[p15_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Forecast lower profit estimate" inline="true" name="textscan.p15_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p15_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p15_v3.csv" table="[p15_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Operating profit by scenario" inline="true" name="textscan.p16_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p16_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p16_v1.csv" table="[p16_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Projected net revenue" inline="true" name="textscan.p16_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p16_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p16_v2.csv" table="[p16_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Break-even sales" inline="true" name="textscan.p16_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p16_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p16_v3.csv" table="[p16_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Cost/discount impacts and recovery" inline="true" name="textscan.p17_v1" version="18.1">
+      <connection class="textscan" directory="data" filename="p17_v1.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p17_v1.csv" table="[p17_v1.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Scenario incremental profit" inline="true" name="textscan.p17_v2" version="18.1">
+      <connection class="textscan" directory="data" filename="p17_v2.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p17_v2.csv" table="[p17_v2.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="FY26 regional profit" inline="true" name="textscan.p17_v3" version="18.1">
+      <connection class="textscan" directory="data" filename="p17_v3.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="p17_v3.csv" table="[p17_v3.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="Value" ordinal="1" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+      <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+    </datasource>
+    <datasource caption="Monthly Finance (synthetic)" inline="true" name="textscan.finance" version="18.1">
+      <connection class="textscan" directory="data" filename="monthly_finance.csv" password="" server="" separator="," header="yes" charset="UTF-8">
+        <relation name="monthly_finance.csv" table="[monthly_finance.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="period" ordinal="0" />
+            <column datatype="real" name="year" ordinal="1" />
+            <column datatype="real" name="month" ordinal="2" />
+            <column datatype="real" name="units" ordinal="3" />
+            <column datatype="real" name="list_sales" ordinal="4" />
+            <column datatype="real" name="discounts" ordinal="5" />
+            <column datatype="real" name="returns" ordinal="6" />
+            <column datatype="real" name="revenue" ordinal="7" />
+            <column datatype="real" name="cogs" ordinal="8" />
+            <column datatype="real" name="logistics" ordinal="9" />
+            <column datatype="real" name="service" ordinal="10" />
+            <column datatype="real" name="overhead" ordinal="11" />
+            <column datatype="real" name="gross_profit" ordinal="12" />
+            <column datatype="real" name="contribution" ordinal="13" />
+            <column datatype="real" name="operating_profit" ordinal="14" />
+            <column datatype="real" name="orders" ordinal="15" />
+            <column datatype="real" name="marketing" ordinal="16" />
+            <column datatype="real" name="fixed" ordinal="17" />
+            <column datatype="real" name="ebitda" ordinal="18" />
+            <column datatype="real" name="depreciation" ordinal="19" />
+            <column datatype="real" name="ebit" ordinal="20" />
+            <column datatype="real" name="interest" ordinal="21" />
+            <column datatype="real" name="tax" ordinal="22" />
+            <column datatype="real" name="net_income" ordinal="23" />
+            <column datatype="real" name="budget_revenue" ordinal="24" />
+            <column datatype="real" name="budget_cost" ordinal="25" />
+            <column datatype="real" name="budget_profit" ordinal="26" />
+            <column datatype="real" name="closing_cash" ordinal="27" />
+            <column datatype="real" name="accounts_receivable" ordinal="28" />
+            <column datatype="real" name="inventory" ordinal="29" />
+            <column datatype="real" name="accounts_payable" ordinal="30" />
+            <column datatype="real" name="dso" ordinal="31" />
+            <column datatype="real" name="dio" ordinal="32" />
+            <column datatype="real" name="dpo" ordinal="33" />
+            <column datatype="real" name="ccc" ordinal="34" />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype="string" name="[period]" role="dimension" type="nominal" />
+      <column datatype="real" name="[year]" role="measure" type="quantitative" />
+      <column datatype="real" name="[month]" role="measure" type="quantitative" />
+      <column datatype="real" name="[units]" role="measure" type="quantitative" />
+      <column datatype="real" name="[list_sales]" role="measure" type="quantitative" />
+      <column datatype="real" name="[discounts]" role="measure" type="quantitative" />
+      <column datatype="real" name="[returns]" role="measure" type="quantitative" />
+      <column datatype="real" name="[revenue]" role="measure" type="quantitative" />
+      <column datatype="real" name="[cogs]" role="measure" type="quantitative" />
+      <column datatype="real" name="[logistics]" role="measure" type="quantitative" />
+      <column datatype="real" name="[service]" role="measure" type="quantitative" />
+      <column datatype="real" name="[overhead]" role="measure" type="quantitative" />
+      <column datatype="real" name="[gross_profit]" role="measure" type="quantitative" />
+      <column datatype="real" name="[contribution]" role="measure" type="quantitative" />
+      <column datatype="real" name="[operating_profit]" role="measure" type="quantitative" />
+      <column datatype="real" name="[orders]" role="measure" type="quantitative" />
+      <column datatype="real" name="[marketing]" role="measure" type="quantitative" />
+      <column datatype="real" name="[fixed]" role="measure" type="quantitative" />
+      <column datatype="real" name="[ebitda]" role="measure" type="quantitative" />
+      <column datatype="real" name="[depreciation]" role="measure" type="quantitative" />
+      <column datatype="real" name="[ebit]" role="measure" type="quantitative" />
+      <column datatype="real" name="[interest]" role="measure" type="quantitative" />
+      <column datatype="real" name="[tax]" role="measure" type="quantitative" />
+      <column datatype="real" name="[net_income]" role="measure" type="quantitative" />
+      <column datatype="real" name="[budget_revenue]" role="measure" type="quantitative" />
+      <column datatype="real" name="[budget_cost]" role="measure" type="quantitative" />
+      <column datatype="real" name="[budget_profit]" role="measure" type="quantitative" />
+      <column datatype="real" name="[closing_cash]" role="measure" type="quantitative" />
+      <column datatype="real" name="[accounts_receivable]" role="measure" type="quantitative" />
+      <column datatype="real" name="[inventory]" role="measure" type="quantitative" />
+      <column datatype="real" name="[accounts_payable]" role="measure" type="quantitative" />
+      <column datatype="real" name="[dso]" role="measure" type="quantitative" />
+      <column datatype="real" name="[dio]" role="measure" type="quantitative" />
+      <column datatype="real" name="[dpo]" role="measure" type="quantitative" />
+      <column datatype="real" name="[ccc]" role="measure" type="quantitative" />
+      <column datatype="real" name="[Gross Margin]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([gross_profit]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Operating Margin]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([operating_profit]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Net Margin]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([net_income]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Contribution Margin]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([contribution]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[EBITDA Margin]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([ebitda]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Discount Rate]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([list_sales]) &lt;&gt; 0 THEN SUM([discounts]) / SUM([list_sales]) END" />
+      </column>
+      <column datatype="real" name="[Return Rate]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([list_sales]) &lt;&gt; 0 THEN SUM([returns]) / SUM([list_sales]) END" />
+      </column>
+      <column datatype="real" name="[Cost of Sales Ratio]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([cogs]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Freight Ratio]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([logistics]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Service Ratio]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([service]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Overhead Ratio]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue]) &lt;&gt; 0 THEN SUM([overhead]) / SUM([revenue]) END" />
+      </column>
+      <column datatype="real" name="[Price per Unit]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([units]) &lt;&gt; 0 THEN SUM([revenue]) / SUM([units]) END" />
+      </column>
+      <column datatype="real" name="[Revenue per Order]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([orders]) &lt;&gt; 0 THEN SUM([revenue]) / SUM([orders]) END" />
+      </column>
+      <column datatype="real" name="[Profit per Order]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([orders]) &lt;&gt; 0 THEN SUM([operating_profit]) / SUM([orders]) END" />
+      </column>
+      <column datatype="real" name="[Tax Rate]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([ebit])-SUM([interest])&gt;0 THEN SUM([tax])/(SUM([ebit])-SUM([interest])) END" />
+      </column>
+      <column datatype="real" name="[Revenue Variance]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([revenue])-SUM([budget_revenue])" />
+      </column>
+      <column datatype="real" name="[Profit Variance]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([operating_profit])-SUM([budget_profit])" />
+      </column>
+      <column datatype="real" name="[Expense Variance]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([cogs])+SUM([logistics])+SUM([service])+SUM([overhead])-SUM([budget_cost])" />
+      </column>
+      <column datatype="real" name="[Revenue Attainment]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([budget_revenue]) &lt;&gt; 0 THEN SUM([revenue]) / SUM([budget_revenue]) END" />
+      </column>
+      <column datatype="real" name="[Profit Attainment]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([budget_profit]) &lt;&gt; 0 THEN SUM([operating_profit]) / SUM([budget_profit]) END" />
+      </column>
+      <column datatype="real" name="[Revenue Fixed Year]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="{ FIXED [year] : SUM([revenue]) }" />
+      </column>
+      <column datatype="real" name="[Profit Fixed Year]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="{ FIXED [year] : SUM([operating_profit]) }" />
+      </column>
+      <column datatype="real" name="[Revenue Include Month]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="{ INCLUDE [month] : SUM([revenue]) }" />
+      </column>
+      <column datatype="real" name="[Revenue Exclude Month]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="{ EXCLUDE [month] : SUM([revenue]) }" />
+      </column>
+      <column datatype="real" name="[Revenue Rank]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="RANK(SUM([revenue]))" />
+      </column>
+      <column datatype="real" name="[Profit Rank]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="RANK(SUM([operating_profit]))" />
+      </column>
+      <column datatype="real" name="[Running Revenue]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="RUNNING_SUM(SUM([revenue]))" />
+      </column>
+      <column datatype="real" name="[Running Profit]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="RUNNING_SUM(SUM([operating_profit]))" />
+      </column>
+      <column datatype="real" name="[Rolling 3M Revenue]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="WINDOW_AVG(SUM([revenue]),-2,0)" />
+      </column>
+      <column datatype="real" name="[Rolling 12M Revenue]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="WINDOW_SUM(SUM([revenue]),-11,0)" />
+      </column>
+      <column datatype="real" name="[Rolling 3M Profit]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="WINDOW_AVG(SUM([operating_profit]),-2,0)" />
+      </column>
+      <column datatype="real" name="[Rolling 12M Profit]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="WINDOW_SUM(SUM([operating_profit]),-11,0)" />
+      </column>
+      <column datatype="real" name="[MoM Revenue Growth]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF LOOKUP(SUM([revenue]),-1)&lt;&gt;0 THEN SUM([revenue])/LOOKUP(SUM([revenue]),-1)-1 END" />
+      </column>
+      <column datatype="real" name="[YoY Revenue Growth]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF LOOKUP(SUM([revenue]),-12)&lt;&gt;0 THEN SUM([revenue])/LOOKUP(SUM([revenue]),-12)-1 END" />
+      </column>
+      <column datatype="real" name="[YoY Profit Growth]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF LOOKUP(SUM([operating_profit]),-12)&lt;&gt;0 THEN SUM([operating_profit])/LOOKUP(SUM([operating_profit]),-12)-1 END" />
+      </column>
+      <column datatype="real" name="[Revenue Share]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([revenue])/TOTAL(SUM([revenue]))" />
+      </column>
+      <column datatype="real" name="[Profit Share]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF TOTAL(SUM([operating_profit]))&lt;&gt;0 THEN SUM([operating_profit])/TOTAL(SUM([operating_profit])) END" />
+      </column>
+      <column datatype="real" name="[Break-even Sales]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([contribution])&gt;0 THEN SUM([overhead])*SUM([revenue])/SUM([contribution]) END" />
+      </column>
+      <column datatype="real" name="[Break-even Units]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([contribution])&gt;0 THEN SUM([overhead])*SUM([units])/SUM([contribution]) END" />
+      </column>
+      <column datatype="real" name="[Margin of Safety]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF SUM([revenue])&gt;0 AND SUM([contribution])&gt;0 THEN 1-SUM([overhead])/SUM([contribution]) END" />
+      </column>
+      <column datatype="real" name="[Cash Conversion Cycle]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="AVG([dso])+AVG([dio])-AVG([dpo])" />
+      </column>
+      <column datatype="real" name="[Rolling Margin]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF WINDOW_SUM(SUM([revenue]),-11,0)&lt;&gt;0 THEN WINDOW_SUM(SUM([operating_profit]),-11,0)/WINDOW_SUM(SUM([revenue]),-11,0) END" />
+      </column>
+      <column datatype="real" name="[Net Working Capital]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([accounts_receivable])+SUM([inventory])-SUM([accounts_payable])" />
+      </column>
+      <column datatype="real" name="[List to Net Reconciliation]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([list_sales])-SUM([discounts])-SUM([returns])-SUM([revenue])" />
+      </column>
+      <column datatype="real" name="[Operating Profit Reconciliation]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([revenue])-SUM([cogs])-SUM([logistics])-SUM([service])-SUM([overhead])-SUM([operating_profit])" />
+      </column>
+      <column datatype="real" name="[Gross Profit Reconciliation]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([revenue])-SUM([cogs])-SUM([gross_profit])" />
+      </column>
+      <column datatype="real" name="[FY CAGR]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF LOOKUP(SUM([revenue]),-5)&gt;0 THEN (SUM([revenue])/LOOKUP(SUM([revenue]),-5))^(1/5)-1 END" />
+      </column>
+      <column datatype="real" name="[Revenue YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([revenue])-LOOKUP(SUM([revenue]),-12)" />
+      </column>
+      <column datatype="real" name="[COGS YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([cogs])-LOOKUP(SUM([cogs]),-12)" />
+      </column>
+      <column datatype="real" name="[Logistics YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([logistics])-LOOKUP(SUM([logistics]),-12)" />
+      </column>
+      <column datatype="real" name="[Service YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([service])-LOOKUP(SUM([service]),-12)" />
+      </column>
+      <column datatype="real" name="[Overhead YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([overhead])-LOOKUP(SUM([overhead]),-12)" />
+      </column>
+      <column datatype="real" name="[Units YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([units])-LOOKUP(SUM([units]),-12)" />
+      </column>
+      <column datatype="real" name="[Gross Profit YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([gross_profit])-LOOKUP(SUM([gross_profit]),-12)" />
+      </column>
+      <column datatype="real" name="[Contribution YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([contribution])-LOOKUP(SUM([contribution]),-12)" />
+      </column>
+      <column datatype="real" name="[Operating Profit YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([operating_profit])-LOOKUP(SUM([operating_profit]),-12)" />
+      </column>
+      <column datatype="real" name="[Net Income YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([net_income])-LOOKUP(SUM([net_income]),-12)" />
+      </column>
+      <column datatype="real" name="[Discounts YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([discounts])-LOOKUP(SUM([discounts]),-12)" />
+      </column>
+      <column datatype="real" name="[Returns YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([returns])-LOOKUP(SUM([returns]),-12)" />
+      </column>
+      <column datatype="real" name="[Orders YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([orders])-LOOKUP(SUM([orders]),-12)" />
+      </column>
+      <column datatype="real" name="[EBITDA YoY Change]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([ebitda])-LOOKUP(SUM([ebitda]),-12)" />
+      </column>
+    </datasource>
+    <datasource name="Parameters" hasconnection="false" inline="true" version="18.1">
+      <column name="[Price Change]" datatype="real" role="measure" type="quantitative" caption="Price Change" param-domain-type="range" value="0">
+        <calculation class="tableau" formula="0" />
+        <range min="-0.5" max="0.5" granularity="0.005" />
+      </column>
+      <column name="[Discount Change PP]" datatype="real" role="measure" type="quantitative" caption="Discount Change PP" param-domain-type="range" value="0">
+        <calculation class="tableau" formula="0" />
+        <range min="-0.5" max="0.5" granularity="0.005" />
+      </column>
+      <column name="[Volume Change]" datatype="real" role="measure" type="quantitative" caption="Volume Change" param-domain-type="range" value="0">
+        <calculation class="tableau" formula="0" />
+        <range min="-0.5" max="0.5" granularity="0.005" />
+      </column>
+      <column name="[Procurement Change]" datatype="real" role="measure" type="quantitative" caption="Procurement Change" param-domain-type="range" value="0">
+        <calculation class="tableau" formula="0" />
+        <range min="-0.5" max="0.5" granularity="0.005" />
+      </column>
+      <column name="[Logistics Change]" datatype="real" role="measure" type="quantitative" caption="Logistics Change" param-domain-type="range" value="0">
+        <calculation class="tableau" formula="0" />
+        <range min="-0.5" max="0.5" granularity="0.005" />
+      </column>
+      <column name="[Marketing Change]" datatype="real" role="measure" type="quantitative" caption="Marketing Change" param-domain-type="range" value="0">
+        <calculation class="tableau" formula="0" />
+        <range min="-0.5" max="0.5" granularity="0.005" />
+      </column>
+      <column name="[Fixed Cost Change]" datatype="real" role="measure" type="quantitative" caption="Fixed Cost Change" param-domain-type="range" value="0">
+        <calculation class="tableau" formula="0" />
+        <range min="-0.5" max="0.5" granularity="0.005" />
+      </column>
+    </datasource>
+    <datasource caption="Interactive Scenario Model" name="textscan.scenarios" inline="true" version="18.1">
+      <connection class="textscan" directory="data" filename="scenario_base.csv" separator="," header="yes" charset="UTF-8">
+        <relation name="scenario_base.csv" table="[scenario_base.csv]" type="table">
+          <columns header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Label" ordinal="0" />
+            <column datatype="real" name="list_sales" ordinal="1" />
+            <column datatype="real" name="discounts" ordinal="2" />
+            <column datatype="real" name="returns" ordinal="3" />
+            <column datatype="real" name="cogs" ordinal="4" />
+            <column datatype="real" name="logistics" ordinal="5" />
+            <column datatype="real" name="service" ordinal="6" />
+            <column datatype="real" name="marketing" ordinal="7" />
+            <column datatype="real" name="fixed" ordinal="8" />
+            <column datatype="real" name="operating_profit" ordinal="9" />
+          </columns>
+        </relation>
+      </connection>
+      <column name="[Label]" datatype="string" role="dimension" type="nominal" caption="Label" />
+      <column name="[list_sales]" datatype="real" role="measure" type="quantitative" caption="list_sales" />
+      <column name="[discounts]" datatype="real" role="measure" type="quantitative" caption="discounts" />
+      <column name="[returns]" datatype="real" role="measure" type="quantitative" caption="returns" />
+      <column name="[cogs]" datatype="real" role="measure" type="quantitative" caption="cogs" />
+      <column name="[logistics]" datatype="real" role="measure" type="quantitative" caption="logistics" />
+      <column name="[service]" datatype="real" role="measure" type="quantitative" caption="service" />
+      <column name="[marketing]" datatype="real" role="measure" type="quantitative" caption="marketing" />
+      <column name="[fixed]" datatype="real" role="measure" type="quantitative" caption="fixed" />
+      <column name="[operating_profit]" datatype="real" role="measure" type="quantitative" caption="operating_profit" />
+      <column name="[Scenario List Sales]" datatype="real" role="measure" type="quantitative" caption="Scenario List Sales">
+        <calculation class="tableau" formula="SUM([list_sales])*(1+[Parameters].[Price Change])*(1+[Parameters].[Volume Change])" />
+      </column>
+      <column name="[Scenario Discounts]" datatype="real" role="measure" type="quantitative" caption="Scenario Discounts">
+        <calculation class="tableau" formula="[Scenario List Sales]*MAX(0,MIN(0.95,SUM([discounts])/SUM([list_sales])+[Parameters].[Discount Change PP]))" />
+      </column>
+      <column name="[Scenario Returns]" datatype="real" role="measure" type="quantitative" caption="Scenario Returns">
+        <calculation class="tableau" formula="([Scenario List Sales]-[Scenario Discounts])*SUM([returns])/(SUM([list_sales])-SUM([discounts]))" />
+      </column>
+      <column name="[Scenario Net Revenue]" datatype="real" role="measure" type="quantitative" caption="Scenario Net Revenue">
+        <calculation class="tableau" formula="[Scenario List Sales]-[Scenario Discounts]-[Scenario Returns]" />
+      </column>
+      <column name="[Scenario COGS]" datatype="real" role="measure" type="quantitative" caption="Scenario COGS">
+        <calculation class="tableau" formula="SUM([cogs])*(1+[Parameters].[Procurement Change])*(1+[Parameters].[Volume Change])" />
+      </column>
+      <column name="[Scenario Logistics]" datatype="real" role="measure" type="quantitative" caption="Scenario Logistics">
+        <calculation class="tableau" formula="SUM([logistics])*(1+[Parameters].[Logistics Change])*(1+[Parameters].[Volume Change])" />
+      </column>
+      <column name="[Scenario Contribution]" datatype="real" role="measure" type="quantitative" caption="Scenario Contribution">
+        <calculation class="tableau" formula="[Scenario Net Revenue]-[Scenario COGS]-[Scenario Logistics]-SUM([service])*(1+[Parameters].[Volume Change])" />
+      </column>
+      <column name="[Scenario Fixed and Marketing]" datatype="real" role="measure" type="quantitative" caption="Scenario Fixed and Marketing">
+        <calculation class="tableau" formula="SUM([marketing])*(1+[Parameters].[Marketing Change])+SUM([fixed])*(1+[Parameters].[Fixed Cost Change])" />
+      </column>
+      <column name="[Scenario Operating Profit]" datatype="real" role="measure" type="quantitative" caption="Scenario Operating Profit">
+        <calculation class="tableau" formula="[Scenario Contribution]-[Scenario Fixed and Marketing]" />
+      </column>
+      <column name="[Scenario Break Even Sales]" datatype="real" role="measure" type="quantitative" caption="Scenario Break Even Sales">
+        <calculation class="tableau" formula="IF [Scenario Contribution]&gt;0 THEN [Scenario Fixed and Marketing]*[Scenario Net Revenue]/[Scenario Contribution] END" />
+      </column>
+      <column name="[Scenario Profit Improvement]" datatype="real" role="measure" type="quantitative" caption="Scenario Profit Improvement">
+        <calculation class="tableau" formula="[Scenario Operating Profit]-SUM([operating_profit])" />
+      </column>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="01.1 Revenue over six years">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Revenue over six years" name="textscan.p01_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p01_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p01_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p01_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="01.2 Operating profit over six years">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Operating profit over six years" name="textscan.p01_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p01_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p01_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p01_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="01.3 FY2026 margin by region">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY2026 margin by region" name="textscan.p01_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p01_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p01_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p01_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="02.1 Monthly revenue">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly revenue" name="textscan.p02_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p02_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p02_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p02_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="02.2 Average selling price">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Average selling price" name="textscan.p02_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p02_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p02_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p02_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="02.3 Monthly units">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly units" name="textscan.p02_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p02_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p02_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p02_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="03.1 Operating profit trend">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Operating profit trend" name="textscan.p03_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p03_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p03_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p03_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="03.2 Profit by category">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Profit by category" name="textscan.p03_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p03_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p03_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p03_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="03.3 Profit by channel">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Profit by channel" name="textscan.p03_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p03_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p03_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p03_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="04.1 Drivers of annual profit change">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Drivers of annual profit change" name="textscan.p04_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p04_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p04_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p04_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="04.2 Operating margin by year">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Operating margin by year" name="textscan.p04_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p04_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p04_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p04_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="04.3 FY26 cost composition">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY26 cost composition" name="textscan.p04_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p04_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p04_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p04_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="05.1 FY26 product category profit">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY26 product category profit" name="textscan.p05_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p05_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p05_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p05_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="05.2 Lifetime ABC revenue">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Lifetime ABC revenue" name="textscan.p05_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p05_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p05_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p05_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="05.3 Lowest lifetime SKU profit">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Lowest lifetime SKU profit" name="textscan.p05_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p05_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p05_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p05_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="06.1 FY26 customer segment profit">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY26 customer segment profit" name="textscan.p06_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p06_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p06_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p06_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="06.2 Lifetime customer cohort revenue">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Lifetime customer cohort revenue" name="textscan.p06_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p06_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p06_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p06_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="06.3 RFM cluster counts">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="RFM cluster counts" name="textscan.p06_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p06_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p06_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p06_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="07.1 Revenue by country">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Revenue by country" name="textscan.p07_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p07_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p07_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p07_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="07.2 Regional operating margin">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Regional operating margin" name="textscan.p07_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p07_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p07_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p07_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="07.3 Lowest country profitability">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Lowest country profitability" name="textscan.p07_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p07_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p07_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p07_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="08.1 FY26 operating costs">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY26 operating costs" name="textscan.p08_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p08_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p08_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p08_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="08.2 Department overhead">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Department overhead" name="textscan.p08_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p08_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p08_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p08_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="08.3 Monthly cost-to-sales">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly cost-to-sales" name="textscan.p08_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p08_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p08_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p08_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="09.1 Realized price over time">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Realized price over time" name="textscan.p09_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p09_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p09_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p09_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="09.2 Realized unit price by category">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Realized unit price by category" name="textscan.p09_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p09_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p09_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p09_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="09.3 Category margin">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Category margin" name="textscan.p09_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p09_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p09_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p09_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="10.1 Operating margin by discount band">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Operating margin by discount band" name="textscan.p10_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p10_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p10_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p10_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="10.2 Loss-making orders by discount band">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Loss-making orders by discount band" name="textscan.p10_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p10_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p10_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p10_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="10.3 Weighted discount trend">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Weighted discount trend" name="textscan.p10_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p10_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p10_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p10_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="11.1 Channel net revenue">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Channel net revenue" name="textscan.p11_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p11_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p11_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p11_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="11.2 Channel operating margin">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Channel operating margin" name="textscan.p11_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p11_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p11_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p11_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="11.3 Return leakage by channel">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Return leakage by channel" name="textscan.p11_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p11_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p11_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p11_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="12.1 Largest supplier cost variances">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Largest supplier cost variances" name="textscan.p12_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p12_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p12_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p12_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="12.2 Supplier delivery days (slowest)">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Supplier delivery days (slowest)" name="textscan.p12_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p12_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p12_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p12_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="12.3 On-time rate (lowest)">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="On-time rate (lowest)" name="textscan.p12_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p12_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p12_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p12_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="13.1 Monthly profit variance">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly profit variance" name="textscan.p13_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p13_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p13_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p13_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="13.2 FY26 actual revenue">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY26 actual revenue" name="textscan.p13_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p13_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p13_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p13_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="13.3 FY26 planned revenue">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY26 planned revenue" name="textscan.p13_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p13_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p13_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p13_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="14.1 Cash conversion cycle">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Cash conversion cycle" name="textscan.p14_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p14_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p14_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p14_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="14.2 Days sales outstanding">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Days sales outstanding" name="textscan.p14_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p14_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p14_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p14_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="14.3 Days inventory outstanding">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Days inventory outstanding" name="textscan.p14_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p14_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p14_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p14_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="15.1 Operating profit: history + forecast">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Operating profit: history + forecast" name="textscan.p15_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p15_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p15_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p15_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="15.2 Revenue: history + forecast">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Revenue: history + forecast" name="textscan.p15_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p15_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p15_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p15_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="15.3 Forecast lower profit estimate">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Forecast lower profit estimate" name="textscan.p15_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p15_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Line" />
+          </pane>
+        </panes>
+        <rows>[textscan.p15_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p15_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="16.1 Operating profit by scenario">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Operating profit by scenario" name="textscan.p16_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p16_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p16_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p16_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="16.2 Projected net revenue">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Projected net revenue" name="textscan.p16_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p16_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p16_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p16_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="16.3 Selected scenario operating profit">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Interactive Scenario Model" name="textscan.scenarios" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.scenarios">
+            <column name="[Label]" datatype="string" role="dimension" type="nominal" caption="Label" />
+            <column name="[list_sales]" datatype="real" role="measure" type="quantitative" caption="list_sales" />
+            <column name="[discounts]" datatype="real" role="measure" type="quantitative" caption="discounts" />
+            <column name="[returns]" datatype="real" role="measure" type="quantitative" caption="returns" />
+            <column name="[cogs]" datatype="real" role="measure" type="quantitative" caption="cogs" />
+            <column name="[logistics]" datatype="real" role="measure" type="quantitative" caption="logistics" />
+            <column name="[service]" datatype="real" role="measure" type="quantitative" caption="service" />
+            <column name="[marketing]" datatype="real" role="measure" type="quantitative" caption="marketing" />
+            <column name="[fixed]" datatype="real" role="measure" type="quantitative" caption="fixed" />
+            <column name="[operating_profit]" datatype="real" role="measure" type="quantitative" caption="operating_profit" />
+            <column name="[Scenario List Sales]" datatype="real" role="measure" type="quantitative" caption="Scenario List Sales">
+              <calculation class="tableau" formula="SUM([list_sales])*(1+[Parameters].[Price Change])*(1+[Parameters].[Volume Change])" />
+            </column>
+            <column name="[Scenario Discounts]" datatype="real" role="measure" type="quantitative" caption="Scenario Discounts">
+              <calculation class="tableau" formula="[Scenario List Sales]*MAX(0,MIN(0.95,SUM([discounts])/SUM([list_sales])+[Parameters].[Discount Change PP]))" />
+            </column>
+            <column name="[Scenario Returns]" datatype="real" role="measure" type="quantitative" caption="Scenario Returns">
+              <calculation class="tableau" formula="([Scenario List Sales]-[Scenario Discounts])*SUM([returns])/(SUM([list_sales])-SUM([discounts]))" />
+            </column>
+            <column name="[Scenario Net Revenue]" datatype="real" role="measure" type="quantitative" caption="Scenario Net Revenue">
+              <calculation class="tableau" formula="[Scenario List Sales]-[Scenario Discounts]-[Scenario Returns]" />
+            </column>
+            <column name="[Scenario COGS]" datatype="real" role="measure" type="quantitative" caption="Scenario COGS">
+              <calculation class="tableau" formula="SUM([cogs])*(1+[Parameters].[Procurement Change])*(1+[Parameters].[Volume Change])" />
+            </column>
+            <column name="[Scenario Logistics]" datatype="real" role="measure" type="quantitative" caption="Scenario Logistics">
+              <calculation class="tableau" formula="SUM([logistics])*(1+[Parameters].[Logistics Change])*(1+[Parameters].[Volume Change])" />
+            </column>
+            <column name="[Scenario Contribution]" datatype="real" role="measure" type="quantitative" caption="Scenario Contribution">
+              <calculation class="tableau" formula="[Scenario Net Revenue]-[Scenario COGS]-[Scenario Logistics]-SUM([service])*(1+[Parameters].[Volume Change])" />
+            </column>
+            <column name="[Scenario Fixed and Marketing]" datatype="real" role="measure" type="quantitative" caption="Scenario Fixed and Marketing">
+              <calculation class="tableau" formula="SUM([marketing])*(1+[Parameters].[Marketing Change])+SUM([fixed])*(1+[Parameters].[Fixed Cost Change])" />
+            </column>
+            <column name="[Scenario Operating Profit]" datatype="real" role="measure" type="quantitative" caption="Scenario Operating Profit">
+              <calculation class="tableau" formula="[Scenario Contribution]-[Scenario Fixed and Marketing]" />
+            </column>
+            <column name="[Scenario Break Even Sales]" datatype="real" role="measure" type="quantitative" caption="Scenario Break Even Sales">
+              <calculation class="tableau" formula="IF [Scenario Contribution]&gt;0 THEN [Scenario Fixed and Marketing]*[Scenario Net Revenue]/[Scenario Contribution] END" />
+            </column>
+            <column name="[Scenario Profit Improvement]" datatype="real" role="measure" type="quantitative" caption="Scenario Profit Improvement">
+              <calculation class="tableau" formula="[Scenario Operating Profit]-SUM([operating_profit])" />
+            </column>
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Scenario Operating Profit]" derivation="User" name="[usr:Scenario Operating Profit:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <datasource-dependencies datasource="Parameters">
+            <column name="[Price Change]" datatype="real" role="measure" type="quantitative" caption="Price Change" param-domain-type="range" value="0">
+              <calculation class="tableau" formula="0" />
+              <range min="-0.5" max="0.5" granularity="0.005" />
+            </column>
+            <column name="[Discount Change PP]" datatype="real" role="measure" type="quantitative" caption="Discount Change PP" param-domain-type="range" value="0">
+              <calculation class="tableau" formula="0" />
+              <range min="-0.5" max="0.5" granularity="0.005" />
+            </column>
+            <column name="[Volume Change]" datatype="real" role="measure" type="quantitative" caption="Volume Change" param-domain-type="range" value="0">
+              <calculation class="tableau" formula="0" />
+              <range min="-0.5" max="0.5" granularity="0.005" />
+            </column>
+            <column name="[Procurement Change]" datatype="real" role="measure" type="quantitative" caption="Procurement Change" param-domain-type="range" value="0">
+              <calculation class="tableau" formula="0" />
+              <range min="-0.5" max="0.5" granularity="0.005" />
+            </column>
+            <column name="[Logistics Change]" datatype="real" role="measure" type="quantitative" caption="Logistics Change" param-domain-type="range" value="0">
+              <calculation class="tableau" formula="0" />
+              <range min="-0.5" max="0.5" granularity="0.005" />
+            </column>
+            <column name="[Marketing Change]" datatype="real" role="measure" type="quantitative" caption="Marketing Change" param-domain-type="range" value="0">
+              <calculation class="tableau" formula="0" />
+              <range min="-0.5" max="0.5" granularity="0.005" />
+            </column>
+            <column name="[Fixed Cost Change]" datatype="real" role="measure" type="quantitative" caption="Fixed Cost Change" param-domain-type="range" value="0">
+              <calculation class="tableau" formula="0" />
+              <range min="-0.5" max="0.5" granularity="0.005" />
+            </column>
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.scenarios].[usr:Scenario Operating Profit:qk]</rows>
+        <cols>[textscan.scenarios].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="17.1 Cost/discount impacts and recovery">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Cost/discount impacts and recovery" name="textscan.p17_v1" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p17_v1">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p17_v1].[sum:Value:qk]</rows>
+        <cols>[textscan.p17_v1].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="17.2 Scenario incremental profit">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Scenario incremental profit" name="textscan.p17_v2" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p17_v2">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p17_v2].[sum:Value:qk]</rows>
+        <cols>[textscan.p17_v2].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="17.3 FY26 regional profit">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="FY26 regional profit" name="textscan.p17_v3" />
+          </datasources>
+          <datasource-dependencies datasource="textscan.p17_v3">
+            <column datatype="string" name="[Label]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Value]" role="measure" type="quantitative" />
+            <column-instance column="[Label]" derivation="None" name="[none:Label:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Value]" derivation="Sum" name="[sum:Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <format attr="color" value="#138F87" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[textscan.p17_v3].[sum:Value:qk]</rows>
+        <cols>[textscan.p17_v3].[none:Label:nk]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="01 Executive Command Centre" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Executive Command Centre</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | FY2026 financial performance and margin erosion</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Net revenue
+$32.77M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Operating profit
+$0.40M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Operating margin
+1.2%</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Profit vs budget
+$-6.70M</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="01.1 Revenue over six years" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="01.2 Operating profit over six years" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="01.3 FY2026 margin by region" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="02 Revenue Intelligence" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Revenue Intelligence</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Sales growth, seasonality and price / volume drivers</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 net revenue
+$32.77M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">YoY growth
+8.0%</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Units sold
+362,603</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Average price
+$90.38</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="02.1 Monthly revenue" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="02.2 Average selling price" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="02.3 Monthly units" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="03 Profitability Intelligence" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Profitability Intelligence</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Gross profit, operating earnings and channel contribution</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Gross profit
+$8.33M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Contribution
+$5.31M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Operating profit
+$0.40M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Net income
+$0.28M</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="03.1 Operating profit trend" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="03.2 Profit by category" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="03.3 Profit by channel" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="04 Margin Leakage Analysis" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Margin Leakage Analysis</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Reconciled FY2025 to FY2026 operating-profit bridge</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY25 operating profit
+$1.74M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 operating profit
+$0.40M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Change
+$-1.34M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Discount change
+$1.35M</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="04.1 Drivers of annual profit change" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="04.2 Operating margin by year" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="04.3 FY26 cost composition" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="05 Product Profitability" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Product Profitability</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Portfolio contribution, ABC classification and loss review</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">SKUs
+1,000</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Loss-making SKUs
+218</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">A-class revenue
+80.0%</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 category profit
+$0.40M</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="05.1 FY26 product category profit" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="05.2 Lifetime ABC revenue" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="05.3 Lowest lifetime SKU profit" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="06 Customer Profitability" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Customer Profitability</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Historical cohort value, concentration and RFM segmentation</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Customers
+25,000</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 operating profit
+$0.40M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Lifetime loss customers
+259</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Top 1% revenue share
+2.1%</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="06.1 FY26 customer segment profit" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="06.2 Lifetime customer cohort revenue" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="06.3 RFM cluster counts" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="07 Geographic Intelligence" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Geographic Intelligence</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Country performance using normalized USD amounts</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Markets
+20</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 revenue
+$32.77M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Best margin country
+United Kingdom</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Logistics spend
+$1.77M</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="07.1 Revenue by country" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="07.2 Regional operating margin" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="07.3 Lowest country profitability" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="08 Cost Intelligence" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Cost Intelligence</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Expense composition, department spend and cost-to-sales ratio</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Total operating costs
+$32.37M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">COGS
+$24.44M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Logistics
+$1.77M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Cost / sales
+98.8%</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="08.1 FY26 operating costs" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="08.2 Department overhead" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="08.3 Monthly cost-to-sales" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="09 Pricing Intelligence" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Pricing Intelligence</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Realized unit prices and contribution economics</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 avg unit price
+$90.38</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 gross margin
+25.4%</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Discounts
+$6.74M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Elasticity
+Not causal</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="09.1 Realized price over time" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="09.2 Realized unit price by category" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="09.3 Category margin" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="10 Discount Optimization" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Discount Optimization</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Discount bands, realized margin and loss exposure</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 discounts
+$6.74M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Weighted discount
+16.8%</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Loss orders
+55,375</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Net revenue
+$32.77M</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="10.1 Operating margin by discount band" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="10.2 Loss-making orders by discount band" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="10.3 Weighted discount trend" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="11 Sales Channel Performance" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Sales Channel Performance</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Net revenue, contribution and return exposure</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Channels
+4</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 sales
+$32.77M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Best revenue channel
+Online</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">FY26 returns
+$0.68M</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="11.1 Channel net revenue" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="11.2 Channel operating margin" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="11.3 Return leakage by channel" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="12 Supply Chain Economics" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Supply Chain Economics</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Procurement variances and supplier service performance</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Suppliers
+80</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Procurement cost
+$24.44M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Cost vs plan
+$2.22M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Avg on time
+89.8%</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="12.1 Largest supplier cost variances" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="12.2 Supplier delivery days (slowest)" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="12.3 On-time rate (lowest)" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="13 Budget vs Actual" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Budget vs Actual</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Monthly deviations from planning targets</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Revenue variance
+$-5.20M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Profit variance
+$-6.70M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Budget profit
+$7.10M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Profit attainment
+5.6%</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="13.1 Monthly profit variance" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="13.2 FY26 actual revenue" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="13.3 FY26 planned revenue" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="14 Working Capital Intelligence" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Working Capital Intelligence</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Cash conversion cycle using monthly balance and monthly flows</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Receivables (Dec)
+$3.27M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Inventory (Dec)
+$3.69M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Payables (Dec)
+$2.28M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">CCC (Dec)
+50.7 days</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="14.1 Cash conversion cycle" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="14.2 Days sales outstanding" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="14.3 Days inventory outstanding" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="15 Financial Forecasting" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Financial Forecasting</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | 2027 projections from time-ordered model selection</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">2027 revenue forecast
+$34.87M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">2027 operating profit
+$-0.12M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Test period
+2026</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Forecast horizon
+12 months</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="15.1 Operating profit: history + forecast" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="15.2 Revenue: history + forecast" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="15.3 Forecast lower profit estimate" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="16 What-If Scenario Simulator" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   What-If Scenario Simulator</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Editable Excel case drivers and Tableau parameter design</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Baseline profit
+$0.40M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Recovery profit
+$4.46M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Recovery increment
+$4.06M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Cases
+5</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="16.1 Operating profit by scenario" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="16.2 Projected net revenue" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="16.3 Selected scenario operating profit" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="17 Strategic Decision Centre" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="900" maxwidth="1600" minheight="900" minwidth="1600" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" w="100000" x="0" y="0" id="1" type-v2="layout-basic" param="horz">
+          <zone h="7500" w="95000" x="2500" y="1500" id="2" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="24" fontcolor="#12233D">PROFIT360   |   Strategic Decision Centre</run>
+            </formatted-text>
+          </zone>
+          <zone h="4500" w="95000" x="2500" y="9000" id="3" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="13" fontcolor="#12233D">Synthetic enterprise data | USD | Evidence-linked priorities and modeled profit recovery</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="2500" y="15000" id="4" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Recovery increment
+$4.06M</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="26250" y="15000" id="5" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Current margin
+1.2%</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="50000" y="15000" id="6" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Recovery margin
+12.5%</run>
+            </formatted-text>
+          </zone>
+          <zone h="11500" w="22500" x="73750" y="15000" id="7" type-v2="text">
+            <formatted-text>
+              <run fontname="Tableau Medium" fontsize="16" fontcolor="#12233D">Opportunities
+4</run>
+            </formatted-text>
+          </zone>
+          <zone h="65000" w="57500" x="2500" y="29000" id="11" name="17.1 Cost/discount impacts and recovery" type-v2="viz" />
+          <zone h="31000" w="35500" x="62000" y="29000" id="12" name="17.2 Scenario incremental profit" type-v2="viz" />
+          <zone h="31500" w="35500" x="62000" y="62500" id="13" name="17.3 FY26 regional profit" type-v2="viz" />
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor="1.0">
+    <window class="worksheet" name="01.1 Revenue over six years" />
+    <window class="worksheet" name="01.2 Operating profit over six years" />
+    <window class="worksheet" name="01.3 FY2026 margin by region" />
+    <window class="dashboard" name="01 Executive Command Centre" maximized="true" />
+    <window class="worksheet" name="02.1 Monthly revenue" />
+    <window class="worksheet" name="02.2 Average selling price" />
+    <window class="worksheet" name="02.3 Monthly units" />
+    <window class="dashboard" name="02 Revenue Intelligence" maximized="true" />
+    <window class="worksheet" name="03.1 Operating profit trend" />
+    <window class="worksheet" name="03.2 Profit by category" />
+    <window class="worksheet" name="03.3 Profit by channel" />
+    <window class="dashboard" name="03 Profitability Intelligence" maximized="true" />
+    <window class="worksheet" name="04.1 Drivers of annual profit change" />
+    <window class="worksheet" name="04.2 Operating margin by year" />
+    <window class="worksheet" name="04.3 FY26 cost composition" />
+    <window class="dashboard" name="04 Margin Leakage Analysis" maximized="true" />
+    <window class="worksheet" name="05.1 FY26 product category profit" />
+    <window class="worksheet" name="05.2 Lifetime ABC revenue" />
+    <window class="worksheet" name="05.3 Lowest lifetime SKU profit" />
+    <window class="dashboard" name="05 Product Profitability" maximized="true" />
+    <window class="worksheet" name="06.1 FY26 customer segment profit" />
+    <window class="worksheet" name="06.2 Lifetime customer cohort revenue" />
+    <window class="worksheet" name="06.3 RFM cluster counts" />
+    <window class="dashboard" name="06 Customer Profitability" maximized="true" />
+    <window class="worksheet" name="07.1 Revenue by country" />
+    <window class="worksheet" name="07.2 Regional operating margin" />
+    <window class="worksheet" name="07.3 Lowest country profitability" />
+    <window class="dashboard" name="07 Geographic Intelligence" maximized="true" />
+    <window class="worksheet" name="08.1 FY26 operating costs" />
+    <window class="worksheet" name="08.2 Department overhead" />
+    <window class="worksheet" name="08.3 Monthly cost-to-sales" />
+    <window class="dashboard" name="08 Cost Intelligence" maximized="true" />
+    <window class="worksheet" name="09.1 Realized price over time" />
+    <window class="worksheet" name="09.2 Realized unit price by category" />
+    <window class="worksheet" name="09.3 Category margin" />
+    <window class="dashboard" name="09 Pricing Intelligence" maximized="true" />
+    <window class="worksheet" name="10.1 Operating margin by discount band" />
+    <window class="worksheet" name="10.2 Loss-making orders by discount band" />
+    <window class="worksheet" name="10.3 Weighted discount trend" />
+    <window class="dashboard" name="10 Discount Optimization" maximized="true" />
+    <window class="worksheet" name="11.1 Channel net revenue" />
+    <window class="worksheet" name="11.2 Channel operating margin" />
+    <window class="worksheet" name="11.3 Return leakage by channel" />
+    <window class="dashboard" name="11 Sales Channel Performance" maximized="true" />
+    <window class="worksheet" name="12.1 Largest supplier cost variances" />
+    <window class="worksheet" name="12.2 Supplier delivery days (slowest)" />
+    <window class="worksheet" name="12.3 On-time rate (lowest)" />
+    <window class="dashboard" name="12 Supply Chain Economics" maximized="true" />
+    <window class="worksheet" name="13.1 Monthly profit variance" />
+    <window class="worksheet" name="13.2 FY26 actual revenue" />
+    <window class="worksheet" name="13.3 FY26 planned revenue" />
+    <window class="dashboard" name="13 Budget vs Actual" maximized="true" />
+    <window class="worksheet" name="14.1 Cash conversion cycle" />
+    <window class="worksheet" name="14.2 Days sales outstanding" />
+    <window class="worksheet" name="14.3 Days inventory outstanding" />
+    <window class="dashboard" name="14 Working Capital Intelligence" maximized="true" />
+    <window class="worksheet" name="15.1 Operating profit: history + forecast" />
+    <window class="worksheet" name="15.2 Revenue: history + forecast" />
+    <window class="worksheet" name="15.3 Forecast lower profit estimate" />
+    <window class="dashboard" name="15 Financial Forecasting" maximized="true" />
+    <window class="worksheet" name="16.1 Operating profit by scenario" />
+    <window class="worksheet" name="16.2 Projected net revenue" />
+    <window class="worksheet" name="16.3 Selected scenario operating profit" />
+    <window class="dashboard" name="16 What-If Scenario Simulator" maximized="true" />
+    <window class="worksheet" name="17.1 Cost/discount impacts and recovery" />
+    <window class="worksheet" name="17.2 Scenario incremental profit" />
+    <window class="worksheet" name="17.3 FY26 regional profit" />
+    <window class="dashboard" name="17 Strategic Decision Centre" maximized="true" />
+  </windows>
+</workbook>

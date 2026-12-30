@@ -1,0 +1,27 @@
+[
+  {
+    "case": "Base Case",
+    "profit": 396914.59149999823,
+    "expected": 396914.5914999964
+  },
+  {
+    "case": "Optimistic Growth",
+    "profit": 3254841.4806688353,
+    "expected": 3254841.4806688344
+  },
+  {
+    "case": "Recession",
+    "profit": -3070069.731830338,
+    "expected": -3070069.7318303385
+  },
+  {
+    "case": "Cost Inflation",
+    "profit": -2585083.8042337084,
+    "expected": -2585083.804233709
+  },
+  {
+    "case": "Profit Recovery Strategy",
+    "profit": 4461427.575868487,
+    "expected": 4461427.5758684855
+  }
+]

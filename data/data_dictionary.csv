@@ -1,0 +1,100 @@
+table,field,type,primary_key,required,definition
+DimChannel,channel_id,INTEGER,True,True,Synthetic source key or attribute
+DimChannel,channel,TEXT,False,False,Synthetic source key or attribute
+DimCurrency,currency_id,INTEGER,True,True,Synthetic source key or attribute
+DimCurrency,currency,TEXT,False,False,Synthetic source key or attribute
+DimCurrency,base_fx,REAL,False,False,Synthetic source key or attribute
+DimCustomer,customer_id,INTEGER,True,True,Synthetic source key or attribute
+DimCustomer,customer,TEXT,False,False,Synthetic source key or attribute
+DimCustomer,country_id,INTEGER,False,False,Synthetic source key or attribute
+DimCustomer,segment,TEXT,False,False,Synthetic source key or attribute
+DimDate,date_id,INTEGER,True,True,Synthetic source key or attribute
+DimDate,date,TEXT,False,True,Synthetic source key or attribute
+DimDate,year,INTEGER,False,False,Synthetic source key or attribute
+DimDate,month,INTEGER,False,False,Synthetic source key or attribute
+DimDate,quarter,INTEGER,False,False,Synthetic source key or attribute
+DimDepartment,department_id,INTEGER,True,True,Synthetic source key or attribute
+DimDepartment,department,TEXT,False,False,Synthetic source key or attribute
+DimGeography,country_id,INTEGER,True,True,Synthetic source key or attribute
+DimGeography,country,TEXT,False,False,Synthetic source key or attribute
+DimGeography,region,TEXT,False,False,Synthetic source key or attribute
+DimGeography,currency_id,INTEGER,False,False,Synthetic source key or attribute
+DimProduct,product_id,INTEGER,True,True,Synthetic source key or attribute
+DimProduct,sku,TEXT,False,False,Synthetic source key or attribute
+DimProduct,category,TEXT,False,False,Synthetic source key or attribute
+DimProduct,supplier_id,INTEGER,False,False,Synthetic source key or attribute
+DimProduct,list_price,REAL,False,False,Synthetic source key or attribute
+DimProduct,unit_cost,REAL,False,False,Synthetic source key or attribute
+DimScenario,scenario_id,INTEGER,True,True,Synthetic source key or attribute
+DimScenario,scenario,TEXT,False,False,Synthetic source key or attribute
+DimSupplier,supplier_id,INTEGER,True,True,Synthetic source key or attribute
+DimSupplier,supplier,TEXT,False,False,Synthetic source key or attribute
+DimSupplier,country_id,INTEGER,False,False,Synthetic source key or attribute
+FactBudget,date_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactBudget,department_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactBudget,scenario_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactBudget,revenue,REAL,False,False,USD normalized; revenue
+FactBudget,cogs,REAL,False,False,USD normalized; cogs
+FactBudget,logistics,REAL,False,False,USD normalized; logistics
+FactBudget,service,REAL,False,False,Synthetic fact at documented table grain
+FactBudget,overhead,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,date_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactCashFlow,opening_cash,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,net_income,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,depreciation,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,change_working_capital,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,capex,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,operating_cash_flow,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,closing_cash,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,accounts_receivable,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,inventory,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,accounts_payable,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,net_ppe,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,equity,REAL,False,False,Synthetic fact at documented table grain
+FactCashFlow,debt,REAL,False,False,Synthetic fact at documented table grain
+FactExpenses,date_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactExpenses,department_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactExpenses,expense,REAL,False,False,Synthetic fact at documented table grain
+FactForecast,date_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactForecast,scenario_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactForecast,revenue,REAL,False,False,USD normalized; revenue
+FactForecast,cogs,REAL,False,False,USD normalized; cogs
+FactForecast,logistics,REAL,False,False,USD normalized; logistics
+FactForecast,service,REAL,False,False,Synthetic fact at documented table grain
+FactForecast,overhead,REAL,False,False,Synthetic fact at documented table grain
+FactForecast,operating_profit,REAL,False,False,USD normalized; operating profit
+FactForecast,lower_profit,REAL,False,False,Synthetic fact at documented table grain
+FactForecast,upper_profit,REAL,False,False,Synthetic fact at documented table grain
+FactInventory,date_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactInventory,product_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactInventory,inventory_value,REAL,False,False,Synthetic fact at documented table grain
+FactInventory,units_on_hand,REAL,False,False,Synthetic fact at documented table grain
+FactProcurement,date_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactProcurement,supplier_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactProcurement,purchase_cost,REAL,False,False,Synthetic fact at documented table grain
+FactProcurement,planned_cost,REAL,False,False,Synthetic fact at documented table grain
+FactProcurement,delivery_days,REAL,False,False,Synthetic fact at documented table grain
+FactProcurement,on_time_rate,REAL,False,False,Synthetic fact at documented table grain
+FactReturns,sale_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactReturns,date_id,INTEGER,False,False,Synthetic fact at documented table grain
+FactReturns,return_usd,REAL,False,False,USD normalized; return usd
+FactReturns,units_returned,INTEGER,False,False,Synthetic fact at documented table grain
+FactSales,sale_id,INTEGER,True,True,Synthetic fact at documented table grain
+FactSales,date_id,INTEGER,False,True,Synthetic fact at documented table grain
+FactSales,product_id,INTEGER,False,True,Synthetic fact at documented table grain
+FactSales,customer_id,INTEGER,False,True,Synthetic fact at documented table grain
+FactSales,country_id,INTEGER,False,True,Synthetic fact at documented table grain
+FactSales,channel_id,INTEGER,False,True,Synthetic fact at documented table grain
+FactSales,currency_id,INTEGER,False,True,Synthetic fact at documented table grain
+FactSales,units,INTEGER,False,False,Synthetic fact at documented table grain
+FactSales,fx,REAL,False,False,Synthetic fact at documented table grain
+FactSales,list_usd,REAL,False,False,Synthetic fact at documented table grain
+FactSales,discount_usd,REAL,False,False,USD normalized; discount usd
+FactSales,returns_usd,REAL,False,False,Synthetic fact at documented table grain
+FactSales,revenue_local,REAL,False,False,Synthetic fact at documented table grain
+FactSales,revenue,REAL,False,False,USD normalized; revenue
+FactSales,cogs,REAL,False,False,USD normalized; cogs
+FactSales,logistics,REAL,False,False,USD normalized; logistics
+FactSales,variable_service,REAL,False,False,Synthetic fact at documented table grain
+FactSales,allocated_overhead,REAL,False,False,USD normalized; allocated overhead
+FactSales,operating_profit,REAL,False,False,USD normalized; operating profit

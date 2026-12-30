@@ -1,0 +1,21 @@
+country_id,country,region,currency_id
+1,United States,Americas,1
+2,Canada,Americas,2
+3,Mexico,Americas,3
+4,Brazil,Americas,4
+5,United Kingdom,Europe,5
+6,France,Europe,6
+7,Germany,Europe,6
+8,Italy,Europe,6
+9,Spain,Europe,6
+10,Netherlands,Europe,6
+11,India,Asia Pacific,7
+12,Japan,Asia Pacific,8
+13,South Korea,Asia Pacific,9
+14,China,Asia Pacific,10
+15,Singapore,Asia Pacific,11
+16,Australia,Asia Pacific,12
+17,South Africa,Middle East & Africa,13
+18,United Arab Emirates,Middle East & Africa,14
+19,Sweden,Europe,15
+20,Switzerland,Europe,16

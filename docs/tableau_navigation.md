@@ -1,0 +1,2 @@
+# Tableau navigation
+The 17 dashboard tabs are ordered. Each has three underlying worksheets with prefixed names (01.1, etc.). Open the TWBX in Tableau Desktop; enable Show Tabs if necessary. Add Navigation objects for one-click routing. Cross-dashboard filters are not pre-verified: chart exports represent different grains, so global filtering requires a shared detailed data source. Native Desktop is required for confirmation.
